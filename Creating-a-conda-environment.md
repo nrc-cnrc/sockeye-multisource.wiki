@@ -1,3 +1,4 @@
+Here's a recipe to create a new conda environment with multi-source Sockeye (NRC).
 ```
 bash
 
